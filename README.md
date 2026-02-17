@@ -1,0 +1,1 @@
+# java-1.8.0-openjdk-1.8.0.392-1.b08.redhat.windows.x86_64
